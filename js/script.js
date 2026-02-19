@@ -1,10 +1,10 @@
 // Capturar datos del formulario 
-let formulario = document.getElementById("Formulario")
+let formulario = document.getElementById("Formulario");
 
 
 // escuchamos el evento submit
 // siempre las llaves dentro del EvenListener
-Formulario .addEventListener("submit", function(e){
+Formulario.addEventListener("submit", function(e){
 // (e) Evitar que la pagina se recargue
   e.preventDefault();
 
@@ -17,8 +17,8 @@ let resultado = document.getElementById("resultado");
 // Proceso la informacion
 // Condicional
 if(edad >= 18){
-    resultado.textContent = "Eres mayor de edad"
+    resultado.textContent = "Eres mayor de edad";
 }else{
-    resultado.textContent = "Eres menos de edad"
+    resultado.textContent = "Eres menor de edad";
 }
 })
